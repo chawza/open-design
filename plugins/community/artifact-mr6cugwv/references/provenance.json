@@ -1,0 +1,19 @@
+{
+  "candidateId": "1a8a11e8-aaed-4927-9643-3621b26b5444",
+  "projectId": "b6b5cdcb-efe5-400a-a540-cc5a59e7b61e",
+  "runId": "3abf081a-c15f-431a-98f1-0636ca8db456",
+  "conversationId": "63c630ae-ecc7-42e1-a997-6bc31e97f114",
+  "provenance": {
+    "summary": "Detected from extracted/ArticleScreener/specs/spec-artifact.md after a successful run.",
+    "detectedAt": 1783169075090
+  },
+  "sourceRefs": [
+    {
+      "kind": "file",
+      "value": "extracted/ArticleScreener/specs/spec-artifact.md",
+      "label": "extracted/ArticleScreener/specs/spec-artifact.md",
+      "size": 1832,
+      "copied": true
+    }
+  ]
+}
